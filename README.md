@@ -64,3 +64,4 @@ Learn the Pages panel before you touch the canvas, and adopt a naming convention
 Axure RP is a trademark of Axure Software Solutions, Inc. This page is an independent interview-style write-up and is not affiliated with or endorsed by the vendor. Product details may change between releases.
 
 <!-- m:505dceb99d -->
+
